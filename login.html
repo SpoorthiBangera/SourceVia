@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | SourceVia</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f5f3ec;
+      color: #20372b;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 950px;
+      min-height: 540px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: white;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 18px 60px #20372b18;
+    }
+
+    .welcome {
+      padding: 50px 38px;
+      color: white;
+      background: linear-gradient(145deg, #173b2b, #376b48);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .brand {
+      font-size: 29px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 55px;
+    }
+
+    .brand span {
+      color: #c8dfac;
+    }
+
+    .welcome h1 {
+      font-size: 38px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .welcome p {
+      color: #e0eadf;
+      line-height: 1.8;
+    }
+
+    .tagline {
+      margin-top: 35px;
+      padding-top: 22px;
+      border-top: 1px solid #ffffff35;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .form-area {
+      padding: 55px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .eyebrow {
+      color: #547c5b;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 31px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #7b857c;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 650;
+      margin: 18px 0 8px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #dce2da;
+      border-radius: 9px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #39744c;
+      box-shadow: 0 0 0 3px #39744c15;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px;
+      border: 0;
+      border-radius: 9px;
+      background: #244b35;
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #173b2b;
+    }
+
+    button:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+
+    #message {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 15px;
+    }
+
+    .register {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #68736b;
+    }
+
+    a {
+      color: #244b35;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .welcome {
+        padding: 28px;
+      }
+
+      .brand {
+        margin-bottom: 25px;
+      }
+
+      .welcome h1 {
+        font-size: 29px;
+      }
+
+      .form-area {
+        padding: 32px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <section class="welcome">
+      <div class="brand">Source<span>Via</span></div>
+
+      <h1>Welcome back.</h1>
+
+      <p>
+        Your connection to trusted medicinal crop sourcing
+        starts here. Sign in to continue your journey.
+      </p>
+
+      <div class="tagline">
+        FROM FARM SOURCE TO TRUSTED SUPPLY
+      </div>
+    </section>
+
+    <section class="form-area">
+      <p class="eyebrow">Your SourceVia account</p>
+      <h2>Sign in</h2>
+
+      <p class="subtitle">
+        Access your account to manage your medicinal crop activities.
+      </p>
+
+      <form id="loginForm">
+        <label for="email">Email address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          autocomplete="email"
+          maxlength="150"
+          required
+        >
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          required
+        >
+
+        <button type="submit">Sign In →</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="register">
+        New to SourceVia? <a href="register.html">Create an account</a>
+      </p>
+
+      <p class="back">
+        <a href="index.html">← Back to homepage</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("loginForm");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      const button = form.querySelector("button");
+      button.disabled = true;
+      button.textContent = "Signing in...";
+      message.textContent = "";
+
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      try {
+        const response = await fetch("api/login.php", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(data)
+        });
+
+        const result = await response.json();
+
+        message.textContent = result.message;
+        message.style.color = result.success ? "#267344" : "#b42318";
+
+        if (result.success) {
+          const destinations = {
+            farmer: "farmer/dashboard.php",
+            company: "company/dashboard.php",
+            admin: "admin/dashboard.php"
+          };
+
+          const destination = destinations[result.user.role];
+
+          if (destination) {
+            window.location.href = destination;
+          }
+        }
+      } catch (error) {
+        message.style.color = "#b42318";
+        message.textContent =
+          "Unable to connect. Check XAMPP and try again.";
+      } finally {
+        button.disabled = false;
+        button.textContent = "Sign In →";
+      }
+    });
+  </script>
+</body>
+</html>
